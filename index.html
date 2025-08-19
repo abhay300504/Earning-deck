@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Quarterly Earnings Report</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <link rel="stylesheet" href="dist/reset.css" />
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="dist/theme/white.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/monokai.css" />
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <h1>Quarterly Earnings Report</h1>
+          <h3>Modern Presentation for Stakeholders</h3>
+          <p>
+            <small>Presented by: The Technical Consulting Team</small><br />
+            <small>Contact: <a href="mailto:23f1001119@ds.study.iitm.ac.in">23f1001119@ds.study.iitm.ac.in</a></small>
+          </p>
+        </section>
+
+        <section data-markdown>
+          <textarea data-template>
+            ## Q2 Financial Highlights
+
+            * **Revenue Growth:** We've seen a strong 15% increase in revenue this quarter.
+            * **Market Share:** Our market share has expanded by 3 percentage points.
+            * **Strategic Investments:** Key investments in AI and machine learning are paying off.
+            * **Looking Ahead:** We project continued growth driven by new product launches.
+
+            ---
+
+            ## Key Performance Indicators
+
+            | Metric                 | Q1 2024      | Q2 2024      |
+            |------------------------|--------------|--------------|
+            | Total Revenue          | $1.2 Billion | $1.4 Billion |
+            | Operating Margin       | 8.5%         | 9.2%         |
+            | Customer Acquisition   | 50,000       | 75,000       |
+          </textarea>
+        </section>
+
+        <section>
+          <h2>Profitability Breakdown</h2>
+          <p>A look at the key drivers of our profit:</p>
+          <ul>
+            <li class="fragment">Cost optimization in supply chain operations.</li>
+            <li class="fragment fade-up">Increased efficiency from automated processes.</li>
+            <li class="fragment fade-in-then-out">Successful negotiation of new vendor contracts.</li>
+            <li class="fragment strike">Reduced marketing spend through targeted campaigns.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Predictive Model for Revenue</h2>
+          <p>This Python code snippet shows our model for forecasting revenue.</p>
+          <pre><code class="python" data-line-numbers="1-2|4,6-7|9-10">
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+
+# Load historical data
+data = pd.read_csv('revenue_history.csv')
+
+# Train a regression model
+model = LinearRegression()
+model.fit(data[['quarter']], data[['revenue']])
+
+# Predict next quarter's revenue
+future_revenue = model.predict([[23]])
+print(f"Projected Q3 Revenue: ${future_revenue[0][0]:,.2f}")
+          </code></pre>
+        </section>
+
+        <section>
+          <h2>Valuation Formula</h2>
+          <p>The Present Value (PV) of a future cash flow is calculated as:</p>
+          \[ PV = \frac{FV}{(1+r)^n} \]
+          <p>Where:</p>
+          <ul>
+            <li>$PV$ is the Present Value</li>
+            <li>$FV$ is the Future Value</li>
+            <li>$r$ is the discount rate</li>
+            <li>$n$ is the number of periods</li>
+          </ul>
+          <aside class="notes">
+            Explain the importance of the discount rate (r) in reflecting risk and
+            market conditions. Higher risk leads to a higher discount rate and lower
+            present value.
+          </aside>
+        </section>
+
+        <section>
+          <h2>Thank You</h2>
+          <p>Open for questions and discussion.</p>
+          <aside class="notes">
+            Prepare to address common questions on financial projections, market
+            trends, and future strategies. Be concise and confident.
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script>
+      Reveal.initialize({
+        controls: true,
+        progress: true,
+        history: true,
+        center: true,
+        transition: "slide",
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+      });
+    </script>
+  </body>
+</html>
